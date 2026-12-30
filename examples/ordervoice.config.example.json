@@ -1,0 +1,12 @@
+{
+  "restaurant_name": "Your Restaurant",
+  "agent_name": "Max",
+  "tax_rate": "0.08",
+  "greeting": "Thanks for calling {restaurant_name}, this is {agent_name}. What can I get started for you?",
+  "menu": [
+    {"id": "pizza_margherita", "name": "Margherita Pizza", "price": "12.50", "aliases": ["margherita", "cheese pizza"], "category": "pizza"},
+    {"id": "pepperoni", "name": "Pepperoni Pizza", "price": "14.00", "aliases": ["pepperoni"], "category": "pizza"},
+    {"id": "garlic_bread", "name": "Garlic Bread", "price": "5.00", "aliases": ["garlic bread"], "category": "sides"},
+    {"id": "coke", "name": "Coke", "price": "2.50", "aliases": ["coke", "cola"], "category": "drinks"}
+  ]
+}

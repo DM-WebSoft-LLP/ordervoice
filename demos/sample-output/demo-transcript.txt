@@ -1,0 +1,38 @@
+================================================================
+  OrderVoice demo  —  Bella Napoli
+  Engine: MockEngine (deterministic, zero API keys)
+================================================================
+
+  Agent  | Thanks for calling Bella Napoli, this is Max. What can I get started for you?
+
+  Caller | Hi! Can I get two margherita pizzas and a garlic bread, for pickup?
+
+  Agent  | Got it. Anything else, or is that everything?
+
+  Caller | Yeah, add a caesar salad and a coke with no ice.
+
+  Agent  | Got it. Anything else, or is that everything?
+
+  Caller | That's everything, thanks.
+
+  Agent  | Can I get a name for the order, and when you'd like it ready?
+
+  Caller | It's under Priya. Around 7pm is great.
+
+  Agent  | Perfect, Priya — that's 5 item(s) for a total of $41.00. We'll have it ready around 7pm. Thanks for your order!
+
+================================================================
+  Order Ticket
+  ------------
+  Type      : PICKUP
+  Name      : Priya
+  Ready     : around 7pm
+
+  2x Margherita Pizza                   25.00
+  1x Garlic Bread                        5.00
+  1x Caesar Salad                        8.50
+  1x Coke (no ice)                       2.50
+
+  Subtotal                              41.00
+  TOTAL                                 41.00
+================================================================
